@@ -1,0 +1,163 @@
+@import url('https://fonts.googleapis.com/css2?family=Covered+By+Your+Grace&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+}
+
+body {
+    font-family: 'Raleway', sans-serif;
+    background-color: #fff2e5;
+}
+
+.header {
+    height: 400px;
+    background-image: url("../Images/background_alt.png");
+    background-position: center;
+    background-size: cover;
+
+}
+
+.header > h1 {
+    font-size: 200px;
+    font-family: "Covered By Your Grace", cursive;
+    color: rgba(0, 0, 0, 0.9);
+    text-align: center;
+    letter-spacing: 15px;
+    box-sizing: border-box;
+    padding-top: 80px;
+}
+
+.main {
+    position: relative;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 24px 24px 60px;
+    --rowH: 700px;
+    box-sizing: border-box;
+}
+
+.main > .country1, .country2, .country3, .country4, .country5, .country6 {
+    position: absolute;
+    width: 50%;
+    padding: 0 24px 15px;
+    box-sizing: border-box;
+
+
+    > h2 {
+        font-family: "Covered By Your Grace", cursive;
+        font-size: 40px;
+        font-weight: 600;
+        background: #ffcc54;
+        text-align: center;
+        text-transform: uppercase;
+        border: 1px solid #000;
+    }
+
+    p {
+        color: #454;
+        padding: 5px 10px;
+        text-align: justify;
+        text-indent: 32px;
+        line-height: 1.5;
+    }
+
+    img {
+        display: block;
+        margin: 0 auto;
+        padding-bottom: 10px;
+    }
+
+    a {
+        display: block;
+        margin: 0 auto;
+        width: fit-content;
+    }
+
+    a:link {
+        color: #214e34;
+        font-weight: 700;
+        text-transform: uppercase;
+        text-decoration: none;
+        letter-spacing: 1px;
+    }
+
+    a:visited {
+        color: #ffcc54;
+    }
+
+    a:hover {
+        color: #000000;
+        font-weight: 900;
+    }
+
+    a:active {
+        color: maroon;
+    }
+}
+
+.country1 {
+    top: 0;
+    left: 0;
+}
+
+.country2 {
+    top: 0;
+    left: 50%;
+}
+
+.country3 {
+    top: 650px;
+    left: 0;
+}
+
+.country4 {
+    top: 650px;
+    left: 50%;
+}
+
+.country5 {
+    top: 1300px;
+    left: 0;
+}
+
+.country6 {
+    top: 1300px;
+    left: 50%;
+}
+
+.footer {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+}
+.footer
+{
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    padding: 12px 20px;
+    background-color: #214e34;
+    color: white;
+    font-weight: bold;
+    text-transform: uppercase;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    z-index: 1000;
+
+    a:link {
+        color: #ffffff;
+        font-weight: 700;
+        text-transform: uppercase;
+        text-decoration: none;
+        letter-spacing: 1px;
+    }
+    a:visited {
+        color: #ffffff;
+    }
+
+    a:hover {
+        color: #f5cb42;
+        font-weight: 900;
+    }
+}
